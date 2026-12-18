@@ -9,28 +9,28 @@
 }:
 
 let
-  version = "2.6.3";
+  version = "2.6.4";
 
   platformMap = {
     "aarch64-darwin" = {
       suffix = "darwin-arm64";
       ext = "zip";
-      hash = "sha256-w+hI1v18VFBVjFnS+movWIDXlR4p+XicBY0ldEOjyRM=";
+      hash = "sha256-6Cu7STl4NUSZ9uU9ovCI5dgrc0MX4Vqfe0hF0t8dIB0=";
     };
     "x86_64-darwin" = {
       suffix = "darwin-x64";
       ext = "zip";
-      hash = "sha256-/0IgKOwlgTY/rmwx70vKeYZLScrkgWv0imM1gFhL+y8=";
+      hash = "sha256-9LhlzwRFuRm3cbueVSXlb1TbNCjuBrS2qQm1G+FePec=";
     };
     "x86_64-linux" = {
       suffix = "linux-x64";
       ext = "tar.gz";
-      hash = "sha256-yovp23DztJpwnH1sk6e0tDkUB1hTDAzsaSL9hnKFcaI=";
+      hash = "sha256-8+x8iZSGd67CZ8Ncfmj0XDrio2QR0MDypGtAlnGIEzs=";
     };
     "aarch64-linux" = {
       suffix = "linux-arm64";
       ext = "tar.gz";
-      hash = "sha256-YgDz4Fg4mvybkba8KTVbQs3J4BHg3Mus7Xruoembi+U=";
+      hash = "sha256-iTH04RZNvSK534488ogsRXPfnrBIrhFzcIfoJX8TGJQ=";
     };
   };
 
